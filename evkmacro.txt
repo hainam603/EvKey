@@ -1,6 +1,5 @@
 ﻿<<Đây là dòng làm dấu Unicode, không được sửa hoặc xoá dòng này>>
 pw||T@t2pqg9
 sf||SELECT * FROM 
-otp||it3#555
 PAR||PARTITION FOR(28)
 captv||adb -s 192.168.1.5:5555 shell screencap -p /sdcard/screen.png && adb -s 192.168.1.5:5555 pull /sdcard/screen.png && powershell -command "Add-Type -AssemblyName System.Windows.Forms; [System.Windows.Forms.Clipboard]::SetImage([System.Drawing.Image]::FromFile((Get-Item 'screen.png').FullName))" && del screen.png
